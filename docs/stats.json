@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-11-28T00:30:06.75816+00:00",
+ "generated_at": "2026-11-29T00:30:07.092743+00:00",
  "since": "2026-09-12T19:39:00+00:00",
- "days": 76,
+ "days": 77,
  "summary": {
-  "trades": 37,
+  "trades": 38,
   "wins": 25,
-  "losses": 12,
-  "win_rate_pct": 67.6,
+  "losses": 13,
+  "win_rate_pct": 65.8,
   "avg_win_pct": 0.84,
   "avg_loss_pct": -3.06,
-  "profit_factor": 0.58,
-  "total_return_pct": -4.92,
+  "profit_factor": 0.54,
+  "total_return_pct": -5.92,
   "best_pct": 1.68,
   "worst_pct": -4.67,
-  "avg_hold_hours": 23.0,
-  "max_drawdown_pct": -6.95,
-  "open_lots": 1
+  "avg_hold_hours": 25.3,
+  "max_drawdown_pct": -7.09,
+  "open_lots": 0
  },
  "curve": [
   {
@@ -169,6 +169,10 @@
   {
    "t": "2026-11-23T17:31:05.886947+00:00",
    "pct": -4.921
+  },
+  {
+   "t": "2026-11-28T05:05:10.575636+00:00",
+   "pct": -5.924
   }
  ],
  "monthly": [
@@ -186,20 +190,12 @@
   },
   {
    "month": "2026-11",
-   "trades": 5,
-   "win_rate_pct": 80.0,
-   "total_return_pct": 0.56
+   "trades": 6,
+   "win_rate_pct": 66.7,
+   "total_return_pct": -0.5
   }
  ],
  "coins": [
-  {
-   "symbol": "TRXUSDT",
-   "trades": 4,
-   "win_rate_pct": 75.0,
-   "avg_return_pct": 0.13,
-   "return_contribution_pct": 0.23,
-   "open_lots": 1
-  },
   {
    "symbol": "BTCUSDT",
    "trades": 2,
@@ -214,6 +210,14 @@
    "win_rate_pct": 66.7,
    "avg_return_pct": 0.15,
    "return_contribution_pct": 0.14,
+   "open_lots": 0
+  },
+  {
+   "symbol": "TRXUSDT",
+   "trades": 5,
+   "win_rate_pct": 60.0,
+   "avg_return_pct": -0.52,
+   "return_contribution_pct": -0.83,
    "open_lots": 0
   },
   {
@@ -233,14 +237,7 @@
    "open_lots": 0
   }
  ],
- "open": [
-  {
-   "symbol": "TRXUSDT",
-   "entry": "breakout",
-   "opened": "2026-11-23T14:04:06.785434+00:00",
-   "unrealized_pct": -2.812
-  }
- ],
+ "open": [],
  "trades": [
   {
    "symbol": "SOLUSDT",
@@ -648,10 +645,21 @@
    "minutes": 326,
    "return_pct": 1.167,
    "account_pct": 0.3976
+  },
+  {
+   "symbol": "TRXUSDT",
+   "entry": "breakout",
+   "exit": "protective_stop",
+   "exit_style": "giveback",
+   "opened": "2026-11-23T14:04:06.785434+00:00",
+   "closed": "2026-11-28T05:05:10.575636+00:00",
+   "minutes": 6661,
+   "return_pct": -3.103,
+   "account_pct": -1.0549
   }
  ],
  "hold": {
-  "total_return_pct": -24.22,
+  "total_return_pct": -25.58,
   "curve": [
    {
     "t": "2026-09-12T19:39:00+00:00",
@@ -966,8 +974,12 @@
     "pct": -24.182
    },
    {
-    "t": "2026-11-28T00:29:00+00:00",
-    "pct": -24.217
+    "t": "2026-11-28T23:59:00+00:00",
+    "pct": -25.301
+   },
+   {
+    "t": "2026-11-29T00:29:00+00:00",
+    "pct": -25.584
    }
   ]
  },
