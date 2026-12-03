@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T00:30:06.169432+00:00",
+ "generated_at": "2026-12-03T00:30:05.895994+00:00",
  "since": "2026-09-12T19:39:00+00:00",
- "days": 80,
+ "days": 81,
  "summary": {
   "trades": 38,
   "wins": 25,
@@ -15,7 +15,7 @@
   "worst_pct": -4.67,
   "avg_hold_hours": 25.3,
   "max_drawdown_pct": -7.09,
-  "open_lots": 0
+  "open_lots": 1
  },
  "curve": [
   {
@@ -210,7 +210,7 @@
    "win_rate_pct": 66.7,
    "avg_return_pct": 0.15,
    "return_contribution_pct": 0.14,
-   "open_lots": 0
+   "open_lots": 1
   },
   {
    "symbol": "TRXUSDT",
@@ -237,7 +237,14 @@
    "open_lots": 0
   }
  ],
- "open": [],
+ "open": [
+  {
+   "symbol": "SOLUSDT",
+   "entry": "signal",
+   "opened": "2026-12-03T00:25:12.085027+00:00",
+   "unrealized_pct": -0.028
+  }
+ ],
  "trades": [
   {
    "symbol": "SOLUSDT",
@@ -659,7 +666,7 @@
   }
  ],
  "hold": {
-  "total_return_pct": -24.54,
+  "total_return_pct": -25.25,
   "curve": [
    {
     "t": "2026-09-12T19:39:00+00:00",
@@ -990,8 +997,12 @@
     "pct": -24.563
    },
    {
-    "t": "2026-12-02T00:29:00+00:00",
-    "pct": -24.544
+    "t": "2026-12-02T23:59:00+00:00",
+    "pct": -25.531
+   },
+   {
+    "t": "2026-12-03T00:29:00+00:00",
+    "pct": -25.245
    }
   ]
  },
