@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-03T00:30:05.895994+00:00",
+ "generated_at": "2026-12-04T00:30:06.492216+00:00",
  "since": "2026-09-12T19:39:00+00:00",
- "days": 81,
+ "days": 82,
  "summary": {
-  "trades": 38,
+  "trades": 40,
   "wins": 25,
-  "losses": 13,
-  "win_rate_pct": 65.8,
+  "losses": 15,
+  "win_rate_pct": 62.5,
   "avg_win_pct": 0.84,
-  "avg_loss_pct": -3.06,
-  "profit_factor": 0.54,
-  "total_return_pct": -5.92,
+  "avg_loss_pct": -2.93,
+  "profit_factor": 0.48,
+  "total_return_pct": -7.24,
   "best_pct": 1.68,
   "worst_pct": -4.67,
-  "avg_hold_hours": 25.3,
-  "max_drawdown_pct": -7.09,
-  "open_lots": 1
+  "avg_hold_hours": 24.2,
+  "max_drawdown_pct": -8.39,
+  "open_lots": 0
  },
  "curve": [
   {
@@ -173,6 +173,14 @@
   {
    "t": "2026-11-28T05:05:10.575636+00:00",
    "pct": -5.924
+  },
+  {
+   "t": "2026-12-03T05:24:12.250885+00:00",
+   "pct": -6.58
+  },
+  {
+   "t": "2026-12-03T23:04:06.656548+00:00",
+   "pct": -7.24
   }
  ],
  "monthly": [
@@ -193,6 +201,12 @@
    "trades": 6,
    "win_rate_pct": 66.7,
    "total_return_pct": -0.5
+  },
+  {
+   "month": "2026-12",
+   "trades": 2,
+   "win_rate_pct": 0.0,
+   "total_return_pct": -1.4
   }
  ],
  "coins": [
@@ -205,19 +219,19 @@
    "open_lots": 0
   },
   {
-   "symbol": "SOLUSDT",
-   "trades": 3,
-   "win_rate_pct": 66.7,
-   "avg_return_pct": 0.15,
-   "return_contribution_pct": 0.14,
-   "open_lots": 1
-  },
-  {
    "symbol": "TRXUSDT",
    "trades": 5,
    "win_rate_pct": 60.0,
    "avg_return_pct": -0.52,
    "return_contribution_pct": -0.83,
+   "open_lots": 0
+  },
+  {
+   "symbol": "SOLUSDT",
+   "trades": 5,
+   "win_rate_pct": 40.0,
+   "avg_return_pct": -0.73,
+   "return_contribution_pct": -1.26,
    "open_lots": 0
   },
   {
@@ -237,14 +251,7 @@
    "open_lots": 0
   }
  ],
- "open": [
-  {
-   "symbol": "SOLUSDT",
-   "entry": "signal",
-   "opened": "2026-12-03T00:25:12.085027+00:00",
-   "unrealized_pct": -0.028
-  }
- ],
+ "open": [],
  "trades": [
   {
    "symbol": "SOLUSDT",
@@ -663,10 +670,32 @@
    "minutes": 6661,
    "return_pct": -3.103,
    "account_pct": -1.0549
+  },
+  {
+   "symbol": "SOLUSDT",
+   "entry": "signal",
+   "exit": "protective_stop",
+   "exit_style": "giveback",
+   "opened": "2026-12-03T00:25:12.085027+00:00",
+   "closed": "2026-12-03T05:24:12.250885+00:00",
+   "minutes": 299,
+   "return_pct": -2.033,
+   "account_pct": -0.6972
+  },
+  {
+   "symbol": "SOLUSDT",
+   "entry": "signal",
+   "exit": "protective_stop",
+   "exit_style": "giveback",
+   "opened": "2026-12-03T22:31:05.99619+00:00",
+   "closed": "2026-12-03T23:04:06.656548+00:00",
+   "minutes": 33,
+   "return_pct": -2.047,
+   "account_pct": -0.707
   }
  ],
  "hold": {
-  "total_return_pct": -25.25,
+  "total_return_pct": -27.96,
   "curve": [
    {
     "t": "2026-09-12T19:39:00+00:00",
@@ -1001,8 +1030,12 @@
     "pct": -25.531
    },
    {
-    "t": "2026-12-03T00:29:00+00:00",
-    "pct": -25.245
+    "t": "2026-12-03T23:59:00+00:00",
+    "pct": -28.446
+   },
+   {
+    "t": "2026-12-04T00:29:00+00:00",
+    "pct": -27.962
    }
   ]
  },
