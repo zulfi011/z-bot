@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-13T00:30:06.745344+00:00",
+ "generated_at": "2026-12-14T00:30:06.953042+00:00",
  "since": "2026-09-12T19:39:00+00:00",
- "days": 91,
+ "days": 92,
  "summary": {
-  "trades": 43,
-  "wins": 28,
+  "trades": 44,
+  "wins": 29,
   "losses": 15,
-  "win_rate_pct": 65.1,
-  "avg_win_pct": 0.87,
+  "win_rate_pct": 65.9,
+  "avg_win_pct": 0.89,
   "avg_loss_pct": -2.93,
-  "profit_factor": 0.56,
-  "total_return_pct": -6.21,
+  "profit_factor": 0.59,
+  "total_return_pct": -5.8,
   "best_pct": 1.68,
   "worst_pct": -4.67,
-  "avg_hold_hours": 27.5,
+  "avg_hold_hours": 27.4,
   "max_drawdown_pct": -8.39,
-  "open_lots": 1
+  "open_lots": 0
  },
  "curve": [
   {
@@ -193,6 +193,10 @@
   {
    "t": "2026-12-12T23:39:14.716348+00:00",
    "pct": -6.21
+  },
+  {
+   "t": "2026-12-13T11:28:12.13181+00:00",
+   "pct": -5.801
   }
  ],
  "monthly": [
@@ -216,19 +220,19 @@
   },
   {
    "month": "2026-12",
-   "trades": 5,
-   "win_rate_pct": 60.0,
-   "total_return_pct": -0.3
+   "trades": 6,
+   "win_rate_pct": 66.7,
+   "total_return_pct": 0.13
   }
  ],
  "coins": [
   {
    "symbol": "TRXUSDT",
-   "trades": 8,
-   "win_rate_pct": 75.0,
-   "avg_return_pct": 0.09,
-   "return_contribution_pct": 0.28,
-   "open_lots": 1
+   "trades": 9,
+   "win_rate_pct": 77.8,
+   "avg_return_pct": 0.22,
+   "return_contribution_pct": 0.71,
+   "open_lots": 0
   },
   {
    "symbol": "BTCUSDT",
@@ -263,14 +267,7 @@
    "open_lots": 0
   }
  ],
- "open": [
-  {
-   "symbol": "TRXUSDT",
-   "entry": "breakout",
-   "opened": "2026-12-12T11:04:07.103725+00:00",
-   "unrealized_pct": 0.664
-  }
- ],
+ "open": [],
  "trades": [
   {
    "symbol": "SOLUSDT",
@@ -744,10 +741,21 @@
    "minutes": 5195,
    "return_pct": 0.937,
    "account_pct": 0.2844
+  },
+  {
+   "symbol": "TRXUSDT",
+   "entry": "breakout",
+   "exit": "trailing_stop",
+   "exit_style": "giveback",
+   "opened": "2026-12-12T11:04:07.103725+00:00",
+   "closed": "2026-12-13T11:28:12.13181+00:00",
+   "minutes": 1464,
+   "return_pct": 1.264,
+   "account_pct": 0.4361
   }
  ],
  "hold": {
-  "total_return_pct": -34.31,
+  "total_return_pct": -33.65,
   "curve": [
    {
     "t": "2026-09-12T19:39:00+00:00",
@@ -1122,8 +1130,12 @@
     "pct": -34.552
    },
    {
-    "t": "2026-12-13T00:29:00+00:00",
-    "pct": -34.309
+    "t": "2026-12-13T23:59:00+00:00",
+    "pct": -34.024
+   },
+   {
+    "t": "2026-12-14T00:29:00+00:00",
+    "pct": -33.653
    }
   ]
  },
