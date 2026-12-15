@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T00:30:06.953042+00:00",
+ "generated_at": "2026-12-15T00:30:07.221271+00:00",
  "since": "2026-09-12T19:39:00+00:00",
- "days": 92,
+ "days": 93,
  "summary": {
   "trades": 44,
   "wins": 29,
@@ -15,7 +15,7 @@
   "worst_pct": -4.67,
   "avg_hold_hours": 27.4,
   "max_drawdown_pct": -8.39,
-  "open_lots": 0
+  "open_lots": 2
  },
  "curve": [
   {
@@ -264,10 +264,23 @@
    "win_rate_pct": 50.0,
    "avg_return_pct": -1.49,
    "return_contribution_pct": -2.97,
-   "open_lots": 0
+   "open_lots": 2
   }
  ],
- "open": [],
+ "open": [
+  {
+   "symbol": "AAVEUSDT",
+   "entry": "signal",
+   "opened": "2026-12-14T22:58:00.232747+00:00",
+   "unrealized_pct": 0.593
+  },
+  {
+   "symbol": "AAVEUSDT",
+   "entry": "signal",
+   "opened": "2026-12-14T23:01:00.26714+00:00",
+   "unrealized_pct": 0.429
+  }
+ ],
  "trades": [
   {
    "symbol": "SOLUSDT",
@@ -755,7 +768,7 @@
   }
  ],
  "hold": {
-  "total_return_pct": -33.65,
+  "total_return_pct": -35.95,
   "curve": [
    {
     "t": "2026-09-12T19:39:00+00:00",
@@ -1134,8 +1147,12 @@
     "pct": -34.024
    },
    {
-    "t": "2026-12-14T00:29:00+00:00",
-    "pct": -33.653
+    "t": "2026-12-14T23:59:00+00:00",
+    "pct": -35.923
+   },
+   {
+    "t": "2026-12-15T00:29:00+00:00",
+    "pct": -35.954
    }
   ]
  },
